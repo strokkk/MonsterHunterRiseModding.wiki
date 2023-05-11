@@ -1,21 +1,21 @@
 <html>
 <body>
 
-Great Sword
-Sword & Shield
-Hammer
-Lance
-Long Sword
-Switch Axe
-Gunlance
-Dual Blades
-Hunting Horn
-Insect Glaive
-Charge Blade
-Light Bowgun
-Heavy Bowgun
-Bow
-Kinsect
+* Great Sword
+* Sword & Shield
+* Hammer
+* Lance
+* Long Sword
+* Switch Axe
+* Gunlance
+* Dual Blades
+* Hunting Horn
+* Insect Glaive
+* Charge Blade
+* Light Bowgun
+* Heavy Bowgun
+* Bow
+* Kinsect
 
 Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name
 -- | -- | -- | -- | -- | --
