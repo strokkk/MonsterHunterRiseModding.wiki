@@ -1,6 +1,6 @@
-## Home
+# Home
 
-## **Getting Started**
+# **Getting Started**
 
 * Tool Collection
 * Extracting Game Files (PC)
