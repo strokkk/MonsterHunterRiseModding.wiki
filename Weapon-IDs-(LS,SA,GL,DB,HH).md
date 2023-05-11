@@ -2,6 +2,7 @@
 <body>
 List of Weapon
 
+
 * Great Sword
 * Sword & Shield
 * Hammer
