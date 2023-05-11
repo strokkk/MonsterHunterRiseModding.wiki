@@ -20,7 +20,7 @@ File & In Game IDs
 * Set Model IDs
 * Skill IDs
 * Stage IDs
-* Weapon IDs
+* [Weapon IDs](https://github.com/strokkk/MonsterHunterRiseModding/wiki/Weapon-IDs)
 * * (GS,SnS,Ham,Lan)
 * * [(LS)](https://github.com/strokkk/MonsterHunterRiseModding/wiki/Weapon-IDs-(LS)#Long-Sword)
 * * (IG,CB,LBG,HBG,Bow)
