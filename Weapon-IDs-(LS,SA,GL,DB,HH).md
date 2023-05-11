@@ -19,6 +19,8 @@
 * Bow
 * Kinsect
 
+# Long Sword
+
 Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name
 -- | -- | -- | -- | -- | --
 08500000 | W_LongSword_000 | 08500005 | L_Swd019 | 60 | Iron Katana I
