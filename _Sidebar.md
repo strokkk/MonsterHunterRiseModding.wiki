@@ -22,6 +22,6 @@ File & In Game IDs
 * Stage IDs
 * Weapon IDs
 * * (GS,SnS,Ham,Lan)
-* * [(LS)](https://github.com/strokkk/MonsterHunterRiseModding/wiki/Weapon-IDs#Long-Sword)
+* * [(LS)](https://github.com/strokkk/MonsterHunterRiseModding/wiki/Weapon-IDs-(LS)#Long-Sword)
 * * (IG,CB,LBG,HBG,Bow)
 * Quest IDs
