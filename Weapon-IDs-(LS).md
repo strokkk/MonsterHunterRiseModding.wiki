@@ -7,7 +7,7 @@
 * Sword & Shield
 * Hammer
 * Lance
-* Long Sword
+* [Long Sword](https://github.com/strokkk/MonsterHunterRiseModding/wiki/Weapon-IDs-(LS)#Long-Sword)
 * Switch Axe
 * Gunlance
 * Dual Blades
