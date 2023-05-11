@@ -10,7 +10,7 @@
 
 File & In Game IDs
 * Armor IDs
-* Buddy Equipment IDs
+* [Buddy Equipment IDs](https://github.com/strokkk/MonsterHunterRiseModding/wiki/Buddy-Equipment-IDs)
 * EFX IDs
 * Endemic Life IDs
 * Item IDs
