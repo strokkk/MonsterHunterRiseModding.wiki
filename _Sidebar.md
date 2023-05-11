@@ -21,7 +21,7 @@ File & In Game IDs
 * Skill IDs
 * Stage IDs
 * Weapon IDs
-* (GS,SnS,Ham,Lan)
-* (LS,SA,GL,DB,HH)
-* (IG,CB,LBG,HBG,Bow)
+* * (GS,SnS,Ham,Lan)
+* * (LS,SA,GL,DB,HH)
+* * (IG,CB,LBG,HBG,Bow)
 * Quest IDs
