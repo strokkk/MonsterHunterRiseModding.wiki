@@ -9,7 +9,7 @@
 # **IDs**
 
 File & In Game IDs
-> * Armor IDs
+1. > * Armor IDs
 > * Buddy Equipment IDs
 > * EFX IDs
 > * Endemic Life IDs
