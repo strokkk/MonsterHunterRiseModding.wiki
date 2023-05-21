@@ -1,3 +1,33 @@
+snow.data.ContentsIdSystem:
+- AllItemMixFlag: `0x80000000`
+- MainCategoryStartBit: `26`
+- SubCategoryStartBit: `20`
+- SubCategoryStartBitMask: `0x000FFFFF`
+
+snow.data.ContentsIdSystem.MainCategoryType:
+- `0x0C000000` Armor
+
+snow.data.ContentsIdSystem.SubCategoryType:
+- `0x0C000000` A_Unclassified
+- `0x0C100000` A_Head
+- `0x0C200000` A_Chest
+- `0x0C300000` A_Arm
+- `0x0C400000` A_Waist
+- `0x0C500000` A_Leg
+- `0x0C600000` A_Max
+
+snow.data.DataDef.PlArmorId:
+- `0x00000000` A_Table_None
+- `0x0C000000` A_None
+- `0x0000FFFF` A_NoneForPlEquipPack
+- `0x00010000` A_Error
+- `0x00010001` A_Changed_EX
+- `0x0C1000AC` A_Head_Max
+- `0x0C2000AC` A_Chest_Max
+- `0x0C3000AC` A_Arm_Max
+- `0x0C4000AC` A_Waist_Max
+- `0x0C5000AC` A_Leg_Max
+
 # Armor IDs
 | Armor ID | Armor Name | SubCategory<br>ID | Enum Name | Model ID | Model Name | Series<br>ID | Series Name | ExChange<br>ID | Sort ID | IsValid |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
